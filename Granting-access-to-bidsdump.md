@@ -1,3 +1,5 @@
+To allow autobids access to your project files, you need to add the user *bidsdump* to your access group on the CFMM Dicom Server. Instructions to do this are as follows: 
+
 Step 1: Navigate to [https://dicom.cfmm.robarts.ca](https://dicom.cfmm.robarts.ca)
 ![Step 1](https://github.com/khanlab/autobids/raw/master/docs/inst1.png)
 Step 2: Login with your UWO credentials
