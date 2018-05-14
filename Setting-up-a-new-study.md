@@ -1,0 +1,1 @@
+# Instructions for setting up a new autobids cfmm study
