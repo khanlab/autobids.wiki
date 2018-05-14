@@ -1,0 +1,1 @@
+![Step 1]([[https://github.com/khanlab/autobids/blob/master/docs/inst1.png|alt=step1]])
